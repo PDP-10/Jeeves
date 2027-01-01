@@ -1,0 +1,18 @@
+@load @makedb
+@save
+@load @jeeves
+@save
+@load @nufork
+@save
+@load @numain
+@save
+@load @query
+@save
+@load dquery,userdj
+@save
+@load daddr
+@save
+@load dsvctl
+@save
+@load dsvrst
+@save

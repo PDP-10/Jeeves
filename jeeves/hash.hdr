@@ -1,0 +1,5 @@
+function hashlabel(var x:exp_label):integer;
+extern;
+
+function hashchunk(var x:exp_chunk):integer;
+extern.

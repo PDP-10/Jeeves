@@ -1,0 +1,17 @@
+function rrsquash(var x:exp_rr):boolean;extern;
+
+function chcomp(var echunk:exp_chunk;
+		    cchunk:rdchunk_pointer;
+		    exact:boolean):boolean;extern;
+
+procedure dlcase(var x:exp_label);extern;
+
+function casechar(ch:char):char;extern;
+
+function compchar(x, y:char):boolean;extern;
+
+procedure caseatom(var inarg:atom;
+		   var outarg:atom);extern;
+
+function compatom(var arg1:atom;
+		  arg2:atom):boolean;extern.

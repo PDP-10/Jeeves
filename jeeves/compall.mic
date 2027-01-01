@@ -1,0 +1,49 @@
+@macro
+*msub,msub/c=domain:msub
+@do domain:'a ADDRR
+@do domain:'a NADDRR
+@do domain:'a ALLOC
+@do domain:'a DSCONV
+@do domain:'a DUMP
+@do domain:'a EUTIL
+@do domain:'a FLOAD
+@do domain:'a HASH
+@do domain:'a IOMSG
+@do domain:'a IOPKT
+@do domain:'a IRDATA
+@do domain:'a JEEVES
+@do domain:'a LPARSE
+@do domain:'a MAKEDB
+@do domain:'a MDEP
+@do domain:'a MSURE
+@do domain:'a NUFORK
+@do domain:'a NUMAIN
+@do domain:'a PP
+@do domain:'a QUERY
+@do domain:'a RSOLVE
+@do domain:'a SERVE
+@do domain:'a TFACE
+@do domain:'a TPORT
+@do domain:'a UDP
+@do domain:'a MAKEDF
+@ex domain:makedf,domain:msub
+@macro
+*domsym,domsym/c=domain:domsym
+*msub,msub/c=msub
+*dquery,dquery/c=domain:dquery
+*daddr,daddr/c=domain:daddr
+*userdj,userdj/c=domain:udjsys,domain:gtdom
+*gtdom,gtdom/c=domain:gtdom
+*dsvctl,dsvctl/c=domain:dsvctl
+*dsvrst,dsvrst/c=domain:dsvrst
+@def lpt: dsk:
+@cref
+*domsym
+*msub
+*dquery
+*daddr
+*userdj
+*gtdom
+*dsvctl
+*dsvrst
+@

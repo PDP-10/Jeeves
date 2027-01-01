@@ -1,0 +1,50 @@
+function smatch(var l:line_buffer
+		;pos:integer
+		;str:atom):boolean;
+extern;
+
+procedure gline(var mypib:pib);
+extern;
+
+procedure rescan(var mypib:pib);
+extern;
+
+function have(var mypib:pib;
+		needed:integer):boolean;
+extern;
+
+function gpibch(var mypib:pib):integer;
+extern;
+
+function issep(var mypib:pib):boolean;
+extern;
+
+function isdot(var mypib:pib):boolean;
+extern;
+
+function ismore(var mypib:pib):boolean;
+extern;
+
+procedure toss_blanks(var mypib:pib);
+extern;
+
+function getatom(var mypib:pib;
+			var myatom:atom):boolean;
+extern;
+
+function getdns(var mypib:pib;
+		  var origin:dname_string;
+		  var dn:dname_string):boolean;
+extern;
+
+function getdname(var mypib:pib;
+			var origin:exp_dname;
+			var dn:exp_dname):boolean;
+extern;
+
+procedure getfn(var mypib:pib;
+		var fn:filename);
+extern;
+
+procedure check_end(var mypib:pib);
+extern.

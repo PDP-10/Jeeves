@@ -1,0 +1,7 @@
+function fload(	var myzone:zone_entry;
+		    origin:exp_dname;
+		var fn:filename):boolean;extern;
+
+function fzload(var myzone:zone_entry;
+		    origin:exp_dname;
+		var fn:filename):boolean;extern.

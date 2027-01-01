@@ -1,0 +1,30 @@
+procedure walklabel(var myzone:zone_entry;
+			procedure callee);extern;
+
+procedure zinit(var myzone:zone_entry);extern;
+
+procedure soa_setup(var myzone:zone_entry);extern;
+
+function findson(var mynode:node_pointer;
+		var mylabel:exp_label;
+		var return_ptr:node_pointer;
+		var n_searched:integer):boolean;extern;
+
+function gonode(var myzone:zone_entry;
+		 var myplace:exp_dname):node_pointer;extern;
+
+procedure walknode(mynode:node_pointer;
+		   procedure callee;
+		   slot:integer;
+		   sequence:integer);extern;
+
+procedure makelt(var myzone:zone_entry);extern;
+
+function concrr(	var myzone:zone_entry;
+			    mynode:node_pointer;
+			var myrr:exp_rr):boolean;extern;
+
+function addrr(	var myzone:zone_entry;
+		var myplace:exp_dname;
+		var mynode:node_pointer;	{ set on return }
+		var myrr:exp_rr):boolean;extern.

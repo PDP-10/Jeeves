@@ -1,0 +1,49 @@
+{	**********************************************************
+
+	This file contains declarations for machine dependent
+	procedures.
+
+	********************************************************** }
+
+procedure tstamp(var x:charfile);
+extern;
+
+procedure imaster;extern;
+
+procedure wmaster;extern;
+
+function cntpage(var mymap:pagemap):integer;extern;
+
+procedure initmaster;extern;
+
+function getmaster:master_block_pointer;extern;
+
+procedure logmaster;extern;
+
+procedure mapmaster(writable:boolean;	(* writable mapin? *)
+		      warm_start:boolean; (* warm start lock code *)
+		      setup_db:boolean;	(* setup database locks etc *)
+		      jsys_file_select:boolean);extern;
+procedure forkmaster;extern;
+
+procedure gcmaster;extern;
+
+procedure up_pages(first_file_page:integer;
+		   page_count:integer);extern;
+procedure up_all;extern;
+
+procedure cpymaster;extern;
+
+procedure mapslave;extern;
+
+function getslave:master_block_pointer;extern;
+
+function pib_init(var mypib:pib;
+		      fn:filename):boolean;
+extern.
+
+
+
+
+
+

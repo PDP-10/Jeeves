@@ -1,0 +1,44 @@
+function int_dtype(    i:integer;
+		   var out_type:dtype):boolean;extern;
+
+function int_dclass(    i:integer;
+		    var out_class:dclass):boolean;extern;
+
+function etoi_edname(var pkt:message_template;
+		     var offset:integer;        
+		     var name:exp_dname;
+		     var ovfl:boolean):boolean;extern;
+
+function etoi_qsctn( var pkt:message_template;
+		     var offset:integer; 
+		     var qsctn:qsection;
+		     var count:integer;
+		     var ovfl:boolean):boolean;extern;
+
+function etoi_sctn( var pkt:message_template;
+		    var offset:integer;
+		    var sctn:section;
+		    var ovfl:boolean):boolean;extern;
+
+function put_rr_dname(    rrec:rr_pointer;
+		      var pkt: message_template;
+		      var offset:integer;
+			  node_dname:boolean):boolean;extern;
+
+function itoe_edname(	  name:exp_dname;
+		     var pkt:message_template;
+		     var offset:integer):boolean;extern;
+
+function itoe_qsctn(var qsec:qsection;
+		    var pkt:message_template;
+		    var offset:integer;
+		    var count:integer):boolean;extern;
+
+function itoe_isctn(var sec:section;
+		    var pkt:message_template;
+		    var offset:integer):boolean;extern;
+
+function itoe_esctn(var sec:section;
+		    var pkt:message_template;
+		    var offset:integer):boolean;extern.
+

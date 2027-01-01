@@ -1,0 +1,64 @@
+function f_net(x:integer):integer;extern;
+
+function f_imp(x:integer):integer;extern;
+
+function getadr(var server:server_type; (* server type block to fill in *)
+		      foreign:boolean; (* should foreign data be used? *)
+		      background:boolean; (* background search? *)
+		      mba:boolean; (* MBA switch *)
+		      ttl:integer (* TTL for resolver, zero is local only *)
+		  ):boolean;extern;
+
+procedure sort_a(var server:server_type);extern;
+
+procedure sort_sa(var sdv:servers_dv);extern;
+
+procedure u_initialize(server:boolean;
+		       wanted_port:integer;
+		       var got_port:integer;
+		       var got_handle:integer);extern;
+
+procedure u_exit(handle:integer);extern;
+
+function u_checksum(var pkt:rawmsg):integer;extern;
+
+function u_receive(    handle:integer;
+		     var toget:rawmsg;
+			 wait:boolean):boolean;extern;
+
+procedure u_send(handle:integer;
+		 var togo:rawmsg);extern;
+
+function f_type(bp:g1bpt):dtype;extern;
+
+function f_class(bp:g1bpt):dclass;extern;
+
+function f_ttl(bp:g1bpt):integer;extern;
+
+procedure s_ttl(bp:g1bpt;value:integer);extern;
+
+function f_length(bp:g1bpt):integer;extern;
+
+function f_data(bp:g1bpt):g1bpt;extern;
+
+procedure st_rdata(var bp:g1bpt);extern;
+
+procedure i_domsg(var mydomsg:domsg);extern;
+
+procedure f_rawmsg(var mydomsg:domsg;
+		     var mytport:transport;
+		     var myrawmsg:rawmsg;
+		     var csavings:integer);extern;
+
+function bestfrom(dest:integer):integer;extern;
+
+procedure s_rawmsg(    myhandle:integer;
+		   var mytport:transport;
+		   var myrawmsg:rawmsg);
+
+extern;
+
+function p_rawmsg(var mydomsg:domsg;
+		  var mytport:transport;
+		  var myrawmsg:rawmsg):boolean;
+extern.

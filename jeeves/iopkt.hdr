@@ -1,0 +1,15 @@
+procedure init_query(server:boolean);extern;
+
+procedure quit_query(xmit:xmit_type);extern;
+
+function parse_pkt(var pkt:message_template;
+		   var qry:query_template):boolean;extern;
+
+function format_pkt(var qry:query_template;
+		    var pkt:message_template):boolean;extern;
+
+function put_query(var qry:query_template):boolean;extern;
+
+function get_query(var qry:query_template;
+		       wait:boolean;
+		   var got_one:boolean):boolean;extern.

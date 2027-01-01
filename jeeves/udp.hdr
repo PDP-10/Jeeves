@@ -1,0 +1,14 @@
+procedure set_server(addr:field32;
+		     port:field16);extern;
+
+procedure udp_initialize(server:boolean);extern;
+
+procedure udp_exit;extern;
+
+function udp_checksum(var buffer:buffer_type):field16;extern;
+
+function udp_receive(var pkt:message_template;
+		     wait_pkt:boolean):boolean;extern;
+
+procedure udp_send(var pkt:message_template);extern.
+

@@ -1,0 +1,22 @@
+@do domain:'a MAKEDF
+@ex domain:makedf,domain:msub
+@macro
+*domsym,domsym/c=domain:domsym
+*msub,msub/c=msub
+*dquery,dquery/c=domain:dquery
+*daddr,daddr/c=domain:daddr
+*userdj,userdj/c=domain:udjsys,domain:gtdom
+*gtdom,gtdom/c=domain:gtdom
+*dsvctl,dsvctl/c=domain:dsvctl
+*dsvrst,dsvrst/c=domain:dsvrst
+@def lpt: dsk:
+@cref
+*domsym
+*msub
+*dquery
+*daddr
+*userdj
+*gtdom
+*dsvctl
+*dsvrst
+@

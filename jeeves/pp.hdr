@@ -1,0 +1,86 @@
+function cvint( var inarg:atom;
+		var outarg:integer):boolean;extern;
+
+procedure ppint(     number:integer;
+		 var myatom:atom);extern;
+
+function cvtime( var inarg:atom;
+		 var outarg:itime):boolean;extern;
+
+procedure cvnnp(    dnp:node_pointer; (* convert node name to IDPB string *)
+	        var bp:g1bpt);extern;
+
+procedure cvdnp(    dnp:dname_pointer;
+	        var bp:g1bpt);extern;
+
+procedure ccvdnp(    dnp:dname_pointer;
+		  var bp:g1bpt);extern;
+
+function cvdname( var iname:big_atom; 
+		  var dn:exp_dname ):boolean;extern;
+
+procedure ppina(     inarg:integer;
+		 var outarg:atom);extern;
+
+function cvina( var inarg:atom;
+		var outarg:integer):boolean;extern;
+
+function tmatch(	mydclass:dclass;
+			myqtype:qtype;
+			mydtype:dtype):boolean;extern;
+
+function v_type(    test_input:integer;
+		var validated_type:dtype):boolean;extern;
+
+function cvtype( var inarg:atom;
+		 var outarg:dtype ):boolean;extern;
+
+procedure pptype(     inarg:dtype;
+		  var outarg:atom );extern;
+
+function cvqtype( var inarg:atom;
+		  var outarg:qtype ):boolean;extern;
+
+procedure ppqtype(     inarg:qtype;
+		   var outarg:atom );extern;
+
+function v_class(    test_input:integer;
+		var validated_class:dclass):boolean;extern;
+
+function cvclass( var inarg:atom;
+		  var outarg:dclass ):boolean;extern;
+
+procedure ppclass(     inarg:dclass;
+		   var outarg:atom );extern;
+
+function cvqclass( var inarg:atom;
+		   var outarg:qclass ):boolean;extern;
+
+procedure ppqclass(     inarg:qclass;
+		    var outarg:atom );extern;
+
+procedure pprcode(     inarg:integer;
+		   var outarg:atom );extern;
+
+procedure ppopcode(    inarg:integer;
+		   var outarg:atom );extern;
+
+procedure ppsect(    sect:sectcode;
+		 var outarg:atom);extern;
+
+function cvptcl( var inarg:atom;
+		 var outarg:integer ):boolean;extern;
+
+procedure ppptcl(     inarg:integer;
+	          var outarg:atom );extern;
+
+function cvport(     inarg:atom;
+		     protocol:integer;  {for later use}
+		 var outarg:integer ):boolean;extern;
+
+procedure ppport(     inarg:integer;
+		      protocol:integer;  {for later use}
+	          var outarg:atom );extern;
+
+procedure pp_init;extern.
+

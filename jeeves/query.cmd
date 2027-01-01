@@ -1,0 +1,1 @@
+domain:query,domain:pp,domain:msub,domain:irdata,domain:udp,domain:dsconv,domain:tface,domain:dump,domain:eutil,domain:addrr,domain:hash,domain:alloc,domain:iopkt,domain:mdep,domain:iomsg,domain:userdj

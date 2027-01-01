@@ -1,0 +1,109 @@
+function h_label(lptr:g1bpt):integer;extern;
+
+function h_chunk(var x:chunke_type):integer;extern;
+
+procedure m_dst(name:g1bpt;
+		var table:dname_string_table);extern;
+
+procedure cvect(var bits:mod_bits;
+		    label_in:g1bpt);extern;
+
+procedure walklabel(var myzone:zone_entry;
+			procedure callee);extern;
+
+procedure m_ulabel(	var myzone:zone_entry;
+			    mylabel:g1bpt;
+			var point:ulabel_pointer);extern;
+
+function f_ulabel(	var myzone:zone_entry;
+			    mylabel:g1bpt;
+			var point:ulabel_pointer):boolean;extern;
+
+function g_ulabel(var myzone:zone_entry;
+		      mylabel:g1bpt):ulabel_pointer;extern;
+
+function f_dname(var myzone:zone_entry;
+		     myname:g1bpt;
+		 var missing:integer;
+		 var point:dname_pointer):boolean;extern;
+
+function m_dname(var myzone:zone_entry;
+		       myname:g1bpt;
+		       level:integer;
+		       point:dname_pointer):dname_pointer;extern;
+
+function g_dname(var myzone:zone_entry;
+		     myname:g1bpt):dname_pointer;extern;
+
+function newnode(var myzone:zone_entry):node_pointer;extern;
+
+procedure hashson(var myzone:zone_entry;
+		      mynode:node_pointer);extern;
+
+function m_son(  var myzone:zone_entry;
+		     father:node_pointer;	{ new father }
+		     leroy:g1bpt;		{ name of child }
+		     brother:node_pointer	{ prior brother, if any }
+		):node_pointer;extern;
+
+function f_son( var mynode:node_pointer;
+		    mylabel:g1bpt; (* byte pointer to label *)
+		var return_ptr:node_pointer;
+		var n_searched:integer):boolean;extern;
+
+function f_node(var myzone:zone_entry;
+		    myplace:g1bpt; (* byte pointer to domain name string *)
+		var return_ptr:node_pointer)
+		:integer;extern;
+
+function g_node(var myzone:zone_entry;
+		    myplace:g1bpt):node_pointer;extern;
+
+procedure walknode(mynode:node_pointer;
+		   procedure callee;
+		   table_index:integer;
+		   sequence:integer);extern;
+
+procedure m_rt(    inrr:g1bpt;
+		 var table:rdchunk_table);extern;
+
+function m_chunk(var	myzone:zone_entry;
+		   var	newchunk:chunke_type;
+			level:integer;
+			splice:rdchunk_pointer)
+		:rdchunk_pointer;extern;
+
+function f_rdata(var myzone:zone_entry;	{ zone for chunks }
+		var table:rdchunk_table;	{ rr with imbedded chunks }
+		var missing:integer;	{ number of chunks	  }
+		var point:rdchunk_pointer
+		):boolean;extern;
+
+function g_rdata(var myzone:zone_entry;	{ zone for chunks }
+		     newrr:G1bpt	{ rr with imbedded chunks }
+		):rdchunk_pointer;extern;
+
+procedure zinit(var myzone:zone_entry);extern;
+
+function m_rr(var myzone:zone_entry;
+		  mynode:node_pointer;
+		  myrr:g1bpt):rr_pointer;extern;
+
+procedure makelt(var myzone:zone_entry);extern;
+
+procedure soa_setup(var myzone:zone_entry);extern;
+
+procedure con_rr(var myzone:zone_entry;
+		     mynode:node_pointer;
+		     myrr:G1bpt);extern;
+
+procedure add_rr(var myzone:zone_entry;
+ 		     myplace:g1bpt;
+		 var mynode:node_pointer;	{ set on return }
+		     myrr:G1bpt);extern;
+
+procedure del_rr(var myzone:zone_entry;	(* zone to change *)
+		     myplace:g1bpt; (* node in zone *)
+		     myqtype:qtype; (* qtype of RRs to zap *)
+		     myqclass:qclass); (* qclass of RRs to zap *)
+		     extern.

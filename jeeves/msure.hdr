@@ -1,0 +1,13 @@
+procedure ruse(var data:fruse; (* cumulative data *)
+	       var base:fruse);	(* base data for start of this session *)
+                               extern;
+
+function hlook(     thost:integer;
+	       var  myhgraph:hgraph):hgraph_index;extern;
+
+procedure hhisto(var myhgraph:hgraph;
+		     tvalue:integer;
+		     thost:integer);extern;
+
+procedure thisto(var mytgraph:tgraph;
+		     tvalue:integer);extern.

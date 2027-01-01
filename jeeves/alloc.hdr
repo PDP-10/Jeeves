@@ -1,0 +1,39 @@
+function getdbpage(count:integer):pagenumber;extern;
+
+function free_round(x:integer):integer;extern;
+
+procedure fret(var myzone:zone_entry;
+		   poolid:sapool;
+		   block:free_block_pointer);extern;
+
+procedure getzpages(var myzone:zone_entry;
+		        poolid:sapool;
+			size:integer);extern;
+
+procedure a_slt(var myzone:zone_entry;
+		var x:secondary_label_table_pointer);extern;
+
+procedure a_ulabel(var myzone:zone_entry;
+		var x:ulabel_pointer;
+		less_bytes:integer);extern;
+
+procedure a_dname(var myzone:zone_entry;
+		var x:dname_pointer);extern;
+
+procedure a_node(var myzone:zone_entry;
+		var x:node_pointer);extern;
+
+procedure a_lht(var myzone:zone_entry;
+		var x:label_hashtable_pointer);extern;
+
+procedure a_rr(var myzone:zone_entry;
+		var x:rr_pointer);extern;
+
+procedure a_rdchunk(var myzone:zone_entry;
+		var x:rdchunk_pointer);extern;
+
+procedure a_litstring(var myzone:zone_entry;
+		      var x:litstring_pointer;
+			  less_bytes:integer);extern;
+
+procedure a_zone(var mzp:zone_entry_pointer);extern.

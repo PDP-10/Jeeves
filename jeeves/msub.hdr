@@ -1,0 +1,150 @@
+function min(arg1:integer;
+	     arg2:integer):integer;extern;
+
+function max(arg1:integer;
+	     arg2:integer):integer;extern;
+
+function quotep(x:pointer):integer;extern;	{ quote a pointer }
+
+function aofpage(x:integer):free_block_pointer;{ page number to address }
+extern;
+
+procedure blkzero(how_long:integer;
+		  block:pointer);extern;
+
+procedure xxblt(from:pointer;
+		dest:pointer;
+		howmany:integer);extern;
+
+function lckptr(var x:lock):lock_pointer;extern;
+
+function chrtype(x:integer):dtype;extern;
+
+function chrclass(x:integer):dclass;extern;
+
+function addint(var x:integer):integer;extern;
+
+function fbptr(var x:file_blk):file_blk_ptr;extern;
+
+function rmptr(var x:rawmsg):rawmsg_pointer;extern;
+
+function intptr(var x:integer):integer_pointer;extern;
+
+function sbptr(var x:search_block):search_block_pointer;extern;
+
+function sizeof(var x:pointer):integer;extern;
+
+procedure cpyptr(fromp:pointer;var toptr:pointer);extern;
+
+procedure modptr(var ptr:pointer;delta:integer);extern;
+
+function bshift(num,shift_count:integer):integer;extern;
+
+function bor(op1,op2:integer):integer;extern;
+
+function band(op1,op2:integer):integer;extern;
+
+function tbit(value:integer; bit_number:integer):boolean;extern;
+
+procedure sbit(var flagword:integer; bit_number:integer);extern;
+
+function msclock:integer;extern;
+procedure mswait(x:integer);extern;
+
+{
+	Byte manipulation subroutines
+
+	byte:=	xildb(var ebp)		increment and load byte
+		xildb(var ebp)		get two octets as a 16 bit thing
+		xidpb(var ebp,value)	increment and deposit
+		xadjbp(var ebp,count)	adjust byte pointer
+		xsetbp(var ebp,base:pointer)	generate G1bpt to first byte
+						of thing base points to
+}
+
+function xildb(var ptr:g1bpt):octet;extern;
+function peekb(    ptr:g1bpt):octet;extern; { XILDB without pointer mod }
+
+function xildb2(var ptr:g1bpt):integer;extern;
+function xildb3(var ptr:g1bpt):integer;extern;
+function xildb4(var ptr:g1bpt):integer;extern;
+
+function sildb4(var ptr:g1bpt):integer;extern;
+
+procedure xidpb(var ebp:g1bpt; value:octet);extern;
+procedure xidpb2(var ebp:g1bpt; value:integer);extern;
+procedure xidpb3(var ebp:g1bpt; value:integer);extern;
+procedure xidpb4(var ebp:g1bpt; value:integer);extern;
+
+procedure xadjbp(var ebp:g1bpt; count:integer);extern;
+
+procedure xsetbp(var ebp:g1bpt; base:pointer);extern;
+
+function xseto(var x:packed array[i..j:integer] of octet):g1bpt;extern;
+
+function lendns(ebp:g1bpt):integer;extern;
+
+function lcomp( var arg1:label_string;
+		var arg2:label_string):integer;
+extern;
+
+function blcomp(    arg1:g1bpt;
+		var arg2:label_string):integer;
+extern;
+
+function elcomp(var e_input:exp_label;
+		    c_ptr:dname_pointer):boolean;
+extern;
+
+function belcomp(   e_input:g1bpt;
+		    c_ptr:dname_pointer):boolean;
+extern;
+
+function bbelcomp(e_input:g1bpt;
+		  c_ptr:g1bpt):boolean;
+extern;
+
+function hashls(var arg:label_string):label_hashrange;
+extern;
+
+function bhash(arg:g1bpt):label_hashrange;
+extern;
+
+procedure copyls(from_ls:g1bpt;
+		 to_ls:g1bpt);
+extern;
+
+procedure ccls(from_ls:g1bpt;
+	       to_ls:g1bpt);
+extern;
+
+procedure copydns(from:g1bpt;
+		  dest:g1bpt);
+extern;
+
+procedure ccdns(from:g1bpt;
+		dest:g1bpt);
+extern;
+
+procedure ccopy(var frombp:g1bpt;
+		var tobp:g1bpt;
+		    size:integer);extern;
+
+function ccomp(str1:g1bpt;str2:g1bpt;length:integer):boolean;extern;
+
+function dnscomp(dname1:g1bpt;
+		 dname2:g1bpt):boolean;
+extern;
+
+procedure xaos(var count:integer);extern;	{ increment by one }
+
+function prlock(var mylock:integer):boolean;extern; { primitive lock }
+procedure pulock(var mylock:integer);extern; { primitive unlock }
+
+function locks(var mylock:lock;deltat:integer;timeout:integer):boolean;extern;
+function locke(var mylock:lock;deltat:integer;timeout:integer):boolean;extern;
+
+procedure ulocks(var mylock:lock);extern;
+procedure ulocke(var mylock:lock);extern;
+
+procedure ilock(var mylock:lock);extern. { lock initialize }

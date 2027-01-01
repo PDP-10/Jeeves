@@ -1,0 +1,1 @@
+function hpref(ipaddress:integer):integer;extern.

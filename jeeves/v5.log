@@ -1,0 +1,204 @@
+Configuration file is: v5.config                                                      
+
+stat
+zloadf .         in 14400 root.zone
+
+Data Structure Stats for file root.zone
+Zone: .
+
+BLOCK                  COUNT  PCT AU_PER USED_AU  PCT  UPCT
+
+zone entries               1 ( 0%)  4586   4586 (25%)
+secondary label tables    22 ( 5%)   258   5676 (31%)
+unique labels             75 (19%)    18    308 ( 2%) (22%)
+domain names              53 (13%)     6    318 ( 2%)
+nodes                     58 (14%)    10    580 ( 3%)
+label hash tables          6 ( 1%)  1010   6060 (33%)
+RRs                      130 (32%)     4    520 ( 3%)
+resource data chunks      42 (10%)     4    168 ( 1%)
+literal strings           16 ( 4%)    12     36 ( 0%) (18%)
+                       ------------------------------
+TOTALS                   403              18252      96% of  37 pages
+
+ 34 delegations found
+
+zloadf arpa.     in 14400 arpa.zone
+
+Data Structure Stats for file arpa.zone
+Zone: ARPA.
+
+BLOCK                  COUNT  PCT AU_PER USED_AU  PCT  UPCT
+
+zone entries               1 ( 0%)  4586   4586 ( 2%)
+secondary label tables    36 ( 0%)   258   9288 ( 3%)
+unique labels           5392 (11%)    18  27658 (10%) (28%)
+domain names            4458 ( 9%)     6  26748 ( 9%)
+nodes                   8093 (17%)    10  80930 (28%)
+label hash tables         29 ( 0%)  1010  29290 (10%)
+RRs                    13576 (29%)     4  54304 (19%)
+resource data chunks   10051 (21%)     4  40204 (14%)
+literal strings         5947 (12%)    12  17080 ( 6%) (23%)
+                       ------------------------------
+TOTALS                 47583             290088      99% of 568 pages
+
+304 delegations found
+
+zloadf gov.      in 14400 gov.zone
+
+Data Structure Stats for file gov.zone
+Zone: GOV.
+
+BLOCK                  COUNT  PCT AU_PER USED_AU  PCT  UPCT
+
+zone entries               1 ( 0%)  4586   4586 (27%)
+secondary label tables    19 ( 3%)   258   4902 (28%)
+unique labels             82 (15%)    18    340 ( 2%) (23%)
+domain names              81 (14%)     6    486 ( 3%)
+nodes                     85 (15%)    10    850 ( 5%)
+label hash tables          5 ( 1%)  1010   5050 (29%)
+RRs                      118 (21%)     4    472 ( 3%)
+resource data chunks     107 (19%)     4    428 ( 2%)
+literal strings           62 (11%)    12    128 ( 1%) (17%)
+                       ------------------------------
+TOTALS                   560              17242      99% of  34 pages
+
+ 19 delegations found
+
+zloadf edu.      in 14400 edu.zone
+
+Data Structure Stats for file edu.zone
+Zone: EDU.
+
+BLOCK                  COUNT  PCT AU_PER USED_AU  PCT  UPCT
+
+zone entries               1 ( 0%)  4586   4586 (13%)
+secondary label tables    26 ( 1%)   258   6708 (19%)
+unique labels            492 (15%)    18   2082 ( 6%) (23%)
+domain names             429 (13%)     6   2574 ( 7%)
+nodes                    546 (17%)    10   5460 (16%)
+label hash tables          7 ( 0%)  1010   7070 (20%)
+RRs                      865 (27%)     4   3460 (10%)
+resource data chunks     552 (17%)     4   2208 ( 6%)
+literal strings          308 (10%)    12    626 ( 2%) (16%)
+                       ------------------------------
+TOTALS                  3226              34774      98% of  69 pages
+
+241 delegations found
+
+zloadf com.      in 14400 com.zone
+
+Data Structure Stats for file com.zone
+Zone: COM.
+
+BLOCK                  COUNT  PCT AU_PER USED_AU  PCT  UPCT
+
+zone entries               1 ( 0%)  4586   4586 (15%)
+secondary label tables    27 ( 1%)   258   6966 (23%)
+unique labels            412 (17%)    18   1780 ( 6%) (24%)
+domain names             215 ( 9%)     6   1290 ( 4%)
+nodes                    418 (17%)    10   4180 (14%)
+label hash tables          6 ( 0%)  1010   6060 (20%)
+RRs                      835 (34%)     4   3340 (11%)
+resource data chunks     325 (13%)     4   1300 ( 4%)
+literal strings          185 ( 8%)    12    378 ( 1%) (17%)
+                       ------------------------------
+TOTALS                  2424              29880      97% of  60 pages
+
+252 delegations found
+
+zloadf mil.      in 14400 mil.zone
+
+Data Structure Stats for file mil.zone
+Zone: MIL.
+
+BLOCK                  COUNT  PCT AU_PER USED_AU  PCT  UPCT
+
+zone entries               1 ( 0%)  4586   4586 (20%)
+secondary label tables    20 ( 1%)   258   5160 (23%)
+unique labels            148 ( 9%)    18    628 ( 3%) (23%)
+domain names             143 ( 9%)     6    858 ( 4%)
+nodes                    152 (10%)    10   1520 ( 7%)
+label hash tables          6 ( 0%)  1010   6060 (27%)
+RRs                      391 (25%)     4   1564 ( 7%)
+resource data chunks     409 (26%)     4   1636 ( 7%)
+literal strings          296 (19%)    12    832 ( 4%) (23%)
+                       ------------------------------
+TOTALS                  1566              22844      96% of  46 pages
+
+ 20 delegations found
+
+zloadf org.      in 14400 org.zone
+
+Data Structure Stats for file org.zone
+Zone: ORG.
+
+BLOCK                  COUNT  PCT AU_PER USED_AU  PCT  UPCT
+
+zone entries               1 ( 0%)  4586   4586 (28%)
+secondary label tables    17 ( 4%)   258   4386 (27%)
+unique labels             69 (15%)    18    296 ( 2%) (23%)
+domain names              64 (14%)     6    384 ( 2%)
+nodes                     72 (16%)    10    720 ( 4%)
+label hash tables          5 ( 1%)  1010   5050 (31%)
+RRs                       95 (21%)     4    380 ( 2%)
+resource data chunks      87 (19%)     4    348 ( 2%)
+literal strings           49 (11%)    12    102 ( 1%) (17%)
+                       ------------------------------
+TOTALS                   459              16252      96% of  33 pages
+
+ 17 delegations found
+
+zloadf net.      in 14400 net.zone
+
+Data Structure Stats for file net.zone
+Zone: NET.
+
+BLOCK                  COUNT  PCT AU_PER USED_AU  PCT  UPCT
+
+zone entries               1 ( 0%)  4586   4586 (28%)
+secondary label tables    18 ( 4%)   258   4644 (29%)
+unique labels             65 (16%)    18    262 ( 2%) (22%)
+domain names              61 (15%)     6    366 ( 2%)
+nodes                     66 (16%)    10    660 ( 4%)
+label hash tables          5 ( 1%)  1010   5050 (31%)
+RRs                       81 (20%)     4    324 ( 2%)
+resource data chunks      75 (18%)     4    300 ( 2%)
+literal strings           43 (10%)    12     90 ( 1%) (17%)
+                       ------------------------------
+TOTALS                   415              16282      96% of  33 pages
+
+ 14 delegations found
+
+apref 224.0.0.0 192.0.0.0 6000 ;class C gets 6  sec ETA
+apref 192.0.0.0 128.0.0.0 5000 ;class B gets 5  sec ETA
+apref 128.0.0.0   0.0.0.0 4000 ;class A gets 4  sec ETA
+apref 255.0.0.0  10.0.0.0 2000 ;net 10  gets 2  sec ETA
+apref 255.0.0.0  26.0.0.0  500 ;net 26  gets .5 sec ETA
+dserve c.isi.edu. 10.0.0.52
+dserve sri-nic.arpa. 10.0.0.51 26.0.0.73
+
+***** Total zone usage *****
+
+BLOCK                  COUNT  PCT AU_PER USED_AU  PCT  UPCT
+
+zone entries               8 ( 0%)  4586  36688 ( 8%)
+secondary label tables   185 ( 0%)   258  47730 (11%)
+unique labels           6735 (12%)    18  33354 ( 7%) (27%)
+domain names            5504 (10%)     6  33024 ( 7%)
+nodes                   9490 (17%)    10  94900 (21%)
+label hash tables         69 ( 0%)  1010  69690 (16%)
+RRs                    16091 (28%)     4  64364 (14%)
+resource data chunks   11648 (21%)     4  46592 (10%)
+literal strings         6906 (12%)    12  19272 ( 4%) (23%)
+                       ------------------------------
+TOTALS                 56636             445614
+
+
+Resolver addresses for * are:  26.3.0.103
+
+Default servers are: 
+sri-nic.arpa 26.0.0.73 10.0.0.51
+c.isi.edu 10.0.0.52
+
+
+911 pages used out of 1024 (88%)

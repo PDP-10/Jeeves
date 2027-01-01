@@ -1,0 +1,13 @@
+procedure get_qsctn( var qsec:qsection;
+			 count:integer);extern;
+
+procedure get_exp_sctn(var sec:section;
+			   op:integer);extern;
+
+procedure dump_pkt(var pkt:message_template);extern;
+
+procedure pr_error(return:field4);extern;
+
+procedure pr_response(var response:query_template);extern.
+
+

@@ -1,0 +1,11 @@
+@pascal
+'a,'a='a/extend/nocheck/nodebug
+^C
+@teco 'a.lst
+
+
+j<sinclude {NOLIST};s
+.u1sMain file continued3lq1,.k>;s
+@delete 'a.lst,
+k 1
+

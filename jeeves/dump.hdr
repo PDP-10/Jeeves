@@ -1,0 +1,103 @@
+function dmpa(var dfile:file;		{ dump an address }
+	          z:integer):integer;extern;
+
+function dmpina(var dfile:file;		{ dump an Internet address }
+		    z:integer):integer;extern;
+
+procedure dmphst(var dfile:file;	{ dump hostname via GTHST or INA }
+		     host:integer);extern;
+
+function dmpelabel(var dfile:file;
+		   var mylabel:exp_label
+		  ):integer;extern;
+
+function dmpedn(var dfile:file;		{ expanded domain name }
+		var myname:exp_dname
+		):integer;extern;
+
+function dmpdn(var dfile:file;		{ domain name }
+		   dpoint:dname_pointer):integer;extern;
+
+function dmpdns(var dfile:file;		{ domain string }
+		    dname:G1bpt):integer;extern;
+
+procedure dmpltable(var dfile:file;
+		    var myzone:zone_entry);extern;
+
+function dmpquote(var dfile:file;
+		      c:octet):integer;extern;
+
+function dmplu(var dfile:file;
+	       var lu:lab_use):integer;extern;
+
+function dmpnn(var dfile:file;
+		   mynode:node_pointer):integer;extern;
+
+function dmpatom(var dfile:file;
+		 var myatom:atom):integer;extern;
+
+procedure dmpcc(var dfile:file;
+		   scan:rdchunk_pointer);extern;
+
+procedure dmprdata(var dfile:file;
+		       mytype:dtype;
+		       myclass:dclass;
+		       scan:rdchunk_pointer);extern;
+
+procedure dmprr(var dfile:file;
+		var rpt:rr_pointer);extern;
+
+procedure dmpdtable(var dfile:file;
+		    var myzone:zone_entry);extern;
+
+procedure dmprrtable(var dfile:file;
+		     var myzone:zone_entry);extern;
+
+procedure dmprdtable(var dfile:file;
+		     var myzone:zone_entry);extern;
+
+procedure dmpmfile(var dfile:file;
+		   var myzone:zone_entry);extern;
+
+procedure dmpzone(var dfile:file;
+		  var myzone:zone_entry);extern;
+
+procedure dumpbuffer(mybuf:rawmsg;	(* buffer to dump *)
+		     dlength:integer; (* number of bytes to dump *)
+		     ftype:file_type;
+		     var fp:file_blk_ptr);extern;
+
+procedure dmp_stg(var dfile:file;
+		  var sadata:stgmap;
+		      pages:integer);	(* non-zero for page usage stats *)
+					extern;
+procedure dmp_zstg(var dfile:file;
+		   var myzone:zone_entry);extern;
+
+function del_count(var myzone:zone_entry):integer;extern; { count delegations }
+
+procedure dmp_dels(var dfile:file;	{ dump delegations }
+		   var myzone:zone_entry);extern;
+
+procedure d_gtad(var dfile:file;
+		     gtad_time:integer);extern;
+
+procedure d_file(var dfile:file; { filename }
+		 var data:filename);extern;
+
+procedure d_databp(var dfile:file;
+		       data:g1bpt);extern;
+
+procedure d_rdv(var dfile:file;
+		var anrdv:rrdv);extern;
+
+procedure d_sect(var dfile:file;
+		 var mydomsg:domsg;
+		     sect:sectcode);extern;
+
+procedure d_domsg(var dfile:file;
+		    var mydomsg:domsg);extern;
+
+procedure d_sa(var dfile:file;
+	       var server:server_type;
+		   details:boolean);extern.
